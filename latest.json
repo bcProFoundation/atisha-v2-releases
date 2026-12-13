@@ -1,0 +1,18 @@
+{
+  "version": "0.1.0-alpha.5",
+  "tag": "atisha-v2-v0.1.0-alpha.5",
+  "publishedAt": "2026-12-13T11:19:12Z",
+  "notes": "Atisha v2 Desktop v0.1.0-alpha.5",
+  "platforms": {
+    "windows-x86_64": {
+      "asset": "atisha-v2-v0.1.0-alpha.5-windows-x86_64.zip",
+      "url": "https://github.com/bcProFoundation/atisha-v2-releases/releases/download/atisha-v2-v0.1.0-alpha.5/atisha-v2-v0.1.0-alpha.5-windows-x86_64.zip",
+      "sha256": "6202b6d71619d675603a36995ac59a899e81dce043e921002a06683bea44fd2f"
+    },
+    "macos-arm64": {
+      "asset": "atisha-v2-v0.1.0-alpha.5-macos-arm64.zip",
+      "url": "https://github.com/bcProFoundation/atisha-v2-releases/releases/download/atisha-v2-v0.1.0-alpha.5/atisha-v2-v0.1.0-alpha.5-macos-arm64.zip",
+      "sha256": "cc453104f067a3b58e66830f70d0a194666673711ae29d11abff05f00d1f7197"
+    }
+  }
+}
